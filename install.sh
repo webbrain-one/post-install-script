@@ -127,7 +127,7 @@ UP_PORTAINER() {
 
 INSTALL_ASDF() {
     echo -e "${GREEN}[INFO] - Instalando asdf.${DEFAULT}"
-    git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.18.0 > /dev/null
+    git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.14.1 > /dev/null
     . "$HOME/.asdf/asdf.sh"
     echo '\n. $HOME/.asdf/asdf.sh' >>~/.bashrc
     echo '\n. $HOME/.asdf/completions/asdf.bash' >>~/.bashrc
